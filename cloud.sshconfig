@@ -5,6 +5,9 @@ Host hackbox-apw.duckdns.org
 Host wetbox
   HostName wetbox.duckdns.org
 
+Host wetboxW
+  HostName 10.9.8.254
+
 #
 # OFFLINE below
 #
