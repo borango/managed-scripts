@@ -15,6 +15,15 @@ Host s9Y
   Port 8022
   HostName 200:4f41:26b:18:40dd:5476:e523:fa3f
 
+
+Host a37
+  Port 8022
+  HostName 10.3.2.37
+
+Host a37Y
+  Port 8022
+  HostName 10.9.8.37
+
 Host a37Y
   Port 8022
   HostName 200:6588:1ba4:9901:6176:673b:e0c3:456d
